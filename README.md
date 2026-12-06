@@ -146,7 +146,7 @@ Do you know Telegram Bot with open sources which is not mentioned in this list? 
 ## Tools
 
 + [Botan.io](http://botan.io/) - The most advanced analytics for your Telegram bot by Yandex
-+ [@Devi11111l_bot](https://t.me/Devi11111l_bot) - Download videos, photos and audio from YouTube, Instagram, TikTok, Facebook, X and SoundCloud by sending a link (Arabic/English)
++ [@Dmanager_app](https://t.me/Dmanager_app) - Download videos, photos and audio from YouTube, Instagram, TikTok, Facebook, X and SoundCloud by sending a link (Arabic/English)
 
 ## Contribution
 
