@@ -146,6 +146,7 @@ Do you know Telegram Bot with open sources which is not mentioned in this list? 
 ## Tools
 
 + [Botan.io](http://botan.io/) - The most advanced analytics for your Telegram bot by Yandex
++ [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP server & Ed25519 API alongside Telegram Mini App `@imbawallet_bot` for crypto virtual Visa/Mastercard cards, travel eSIMs, and digital gift cards
 
 ## Contribution
 
