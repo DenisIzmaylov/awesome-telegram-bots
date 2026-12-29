@@ -81,6 +81,11 @@ Do you know Telegram Bot with open sources which is not mentioned in this list? 
 
 ## Libraries
 
+### Blood
+
++ [bloodgram](https://github.com/BlindMaster24/bloodgram) - Typed Telegram Bot API 10.5 framework for Blood with dispatcher, FSM, polling and webhooks.
++ [bloodmt](https://github.com/BlindMaster24/bloodmt) - MTProto 2.0 client framework for Blood with TL codecs, cryptography, authentication and updates.
+
 ### DotNET
 
 + [MrRoundRobin-bot](https://github.com/MrRoundRobin/telegram.bot) - CSharp library to talk to Telegrams Bot API
